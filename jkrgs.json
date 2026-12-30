@@ -1,0 +1,12 @@
+{
+	"id": "jkrgoldtrack",
+	"name": "Jesters Gold Tracker",
+	"author": [ "TheOneGoofAli" ],
+	"description": "Adds a Joker Gold Stickers progress bar to current profile and stats",
+	"prefix": "glds",
+	"main_file": "jkrgs.lua",
+	"priority": 0,
+	"version": "1.0.0",
+	"icon_path": "modicon.png",
+	"dependencies": [ "Steamodded (>=1.0.0~BETA-1531zeebee)" ],
+}

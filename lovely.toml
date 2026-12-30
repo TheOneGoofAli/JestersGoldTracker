@@ -1,0 +1,16 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = -9
+
+[[patches]]
+[patches.pattern]
+target = "functions/UI_definitions.lua"
+pattern = '''
+return {n=G.UIT.R, config={align = "cm", padding = 0.05, r = 0.1, colour = G.C.BLACK, emboss = 0.05}, nodes={
+'''
+position = "before"
+payload = '''
+if jkrgs then jkrgs.add_gold_stick_count(rows, text_scale, bar_colour, smaller) end
+'''
+match_indent = true
